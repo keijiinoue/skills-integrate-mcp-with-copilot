@@ -16,6 +16,7 @@ body {
 }
 
 header {
+  position: relative;
   text-align: center;
   padding: 20px 0;
   margin-bottom: 30px;
@@ -26,6 +27,52 @@ header {
 
 header h1 {
   margin-bottom: 10px;
+}
+
+.icon-button {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  font-size: 22px;
+  line-height: 1;
+}
+
+#account-button {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background-color: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+#account-button:hover,
+#account-button.authenticated {
+  background-color: white;
+  color: #1a237e;
+}
+
+.account-menu {
+  position: absolute;
+  z-index: 2;
+  top: 62px;
+  right: 16px;
+  min-width: 210px;
+  padding: 14px;
+  color: #333;
+  text-align: left;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.account-menu p {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.account-menu button {
+  width: 100%;
 }
 
 main {
@@ -115,8 +162,11 @@ section h3 {
   border: none;
   color: #c62828;
   cursor: pointer;
-  font-size: 14px;
-  padding: 2px 5px;
+  width: 30px;
+  height: 30px;
+  font-size: 22px;
+  line-height: 1;
+  padding: 0;
   transition: all 0.2s;
   border-radius: 3px;
 }
@@ -190,6 +240,63 @@ button:hover {
 
 .hidden {
   display: none;
+}
+
+dialog {
+  width: min(420px, calc(100% - 32px));
+  margin: auto;
+  padding: 24px;
+  color: #333;
+  background-color: white;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.28);
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.55);
+}
+
+.dialog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.close-button {
+  color: #333;
+  background: transparent;
+}
+
+.close-button:hover {
+  color: #1a237e;
+  background-color: #eee;
+}
+
+#login-error {
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 10px;
+  }
+
+  header {
+    padding: 64px 12px 20px;
+  }
+
+  #account-button {
+    top: 12px;
+    right: 12px;
+  }
+
+  .account-menu {
+    top: 58px;
+    right: 12px;
+  }
 }
 
 footer {

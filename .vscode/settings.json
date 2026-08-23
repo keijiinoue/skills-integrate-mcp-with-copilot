@@ -2,6 +2,7 @@
     "python-envs.defaultEnvManager": "ms-python.python:system",
     "python.defaultInterpreterPath": "/usr/local/bin/python",
     "chat.tools.terminal.autoApprove": {
-        "/usr/local/bin/python": true
+        "/usr/local/bin/python": true,
+        "git remote": true
     }
 }
